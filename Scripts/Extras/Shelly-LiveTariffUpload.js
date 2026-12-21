@@ -1,5 +1,5 @@
 /* Jos haluat tukea spot-hinta.fi palvelua: www.buymeacoffee.com/spothintafi
-   Tuetut Shelly ohjelmistot: 1.4.4 - 1.6.2. Skriptin versio: 2025-06-02 */
+   Tuetut Shelly ohjelmistot: 1.7.1 - 2.2.0 Skriptin versio: 2026-12-21 */
 
 // Asetukset
 const ApiUrl = ""; // Shelly Control sivustolta haettu Live Tariff osoite (https://shelly...)

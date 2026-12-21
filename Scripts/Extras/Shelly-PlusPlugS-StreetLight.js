@@ -1,5 +1,5 @@
 // Thank you for your support: www.buymeacoffee.com/spothintafi
-// Supported Shelly firmwares: 1.4.4 - 1.7.1. Script version: 2025-10-18
+// Supported Shelly firmwares: 1.7.1 - 2.2.0 Script version: 2026-12-21
 
 // Note: This script works only with "Shelly Plus Plug S" -smart plug
 // Note: The script works with 15-minute prices
