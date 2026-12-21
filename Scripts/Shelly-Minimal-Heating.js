@@ -1,5 +1,5 @@
 // Thank you for your support: www.buymeacoffee.com/spothintafi
-// Supported Shelly firmwares: 1.4.4 - 1.7.1. Script version: 2026-01-19
+// Supported Shelly firmwares: 1.7.1 - 2.2.0 Script version: 2026-12-21
 
 // Note: The script works with 15-minute prices, meaning the selected periods can start and end at 15-minute intervals.
 // Note: Heating day is starting 22:00 and ending 21:59 the next day.
